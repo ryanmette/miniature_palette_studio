@@ -4284,6 +4284,9 @@ function wire() {
   $('#aboutClose').addEventListener('click', () => about.close());
   about.addEventListener('click', e => { if (e.target === about) about.close(); });   // click outside the panel
   about.addEventListener('close', () => { (aboutOpener || $('#aboutOpen')).focus({ preventScroll: true }); aboutOpener = null; });
+  // The tip link shows on the web only. It is hidden in the HTML, so if this line does not run, it stays hidden:
+  // the safe side for the iPhone app (Apple's guideline 3.1.1; CLAUDE_NATIVE.md §8).
+  $('#aboutTip').hidden = !!globalThis.Capacitor?.isNativePlatform?.();
   $('#deleteOpen').addEventListener('click', confirmDelete);
 }
 

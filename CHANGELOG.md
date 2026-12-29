@@ -13,6 +13,10 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
   from `native/assets/`. `CLAUDE_NATIVE.md` is active from this change. `package-lock.json` is committed now,
   so a Capacitor version change is a deliberate change. This is not a release: the native app is `2.x` and
   has its own releases later.
+- **A Ko-fi link in About** (web; `docs/MONETIZATION.md` F). **Support Palette Studio** is a short section with
+  one plain link. A tip is optional and unlocks nothing. The link makes no external request until a person
+  opens it. The iPhone app does not show it, because Apple's guideline 3.1.1 gives in-app purchase as the way
+  to tip the developer.
 ### Fixed
 - **iPhone app: no white strips at the top and bottom of the screen.** `capacitor.config.json` had
   `contentInset: "always"`, so the iOS web view moved the page in as well as the page's own safe-area

@@ -448,6 +448,8 @@ const LOCALES = {
     aboutMoreHtml: 'The Help page explains <a href="support.html#matching">how the matching works</a> in plain words, and lists the <a href="support.html#shortcuts">keyboard shortcuts</a>.',
     aboutPrivacyHtml: 'Runs entirely in your browser — no accounts, no server, no tracking, and no external requests. Your shelf (owned paints, your shopping list) and your settings stay on this device. Read the full <a href="privacy.html">privacy policy</a>.',
     aboutSupportHtml: 'A question, a missing paint, or something not working? See <a href="support.html">Help and support</a>.',
+    aboutTipHead: 'Support Palette Studio',
+    aboutTipHtml: 'Palette Studio is free. If it helps you, you can <a href="https://ko-fi.com/ryanmette" target="_blank" rel="noopener">support it on Ko-fi</a>. A tip is optional and unlocks nothing: every painter gets the same app.',
     aboutFontsHtml: 'Type: <strong>Barlow Condensed</strong> (Jeremy Tribby) and <strong>IBM Plex Sans</strong> (IBM), both under the SIL Open Font License 1.1 and served from this site.',
     yourShelfHead: 'Your shelf on this device',
     yourShelfBody: 'Your owned paints, your shopping list and your settings are kept only in this browser. To keep a copy, use ⋯ → Back up everything.',
