@@ -18,6 +18,9 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
   opens it. The iPhone app does not show it, because Apple's guideline 3.1.1 gives in-app purchase as the way
   to tip the developer.
 ### Fixed
+- **⋯ → Brand: the arrow is beside the brand's name again** (web; Ryan's screenshot, 2026-12-29). With a mouse in
+  Chrome, Edge and Safari 27, the arrow was on a second line under the name, and the name sat at the top of the
+  box. The box's own rule (`display: block`) won over the row layout that every select uses.
 - **iPhone app: no white strips at the top and bottom of the screen.** `capacitor.config.json` had
   `contentInset: "always"`, so the iOS web view moved the page in as well as the page's own safe-area
   padding. The web view's white background showed behind the clock and the home bar, with a double gap

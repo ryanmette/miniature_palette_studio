@@ -944,3 +944,11 @@ test('the tip link starts hidden and is not in the pages that the iPhone app als
   assert.equal(page('index.html').match(/ko-fi\.com/g).length, 1);   // one link, inside #aboutTip; no widget
   for (const f of ['support.html', 'privacy.html']) assert.doesNotMatch(page(f), /ko-?fi/i);
 });
+
+test('no rule gives a select display: block, which puts its chevron under its label (§3.5 Select)', () => {
+  const css = readFileSync(new URL('../src/styles/app.css', import.meta.url), 'utf8');
+  // the selects' own classes, and the selectors that end in the element itself
+  const blocks = [...css.matchAll(/([^{}]*)\{([^{}]*)\}/g)].filter(([, sel, body]) =>
+    /(^|[\s,])(\.brandsel|\.storewhich|select)(\.[\w-]+)?\s*(,|$)/.test(sel.replace(/\/\*[\s\S]*?\*\//g, '').trim()) && /display:\s*(inline-)?block/.test(body));
+  assert.deepEqual(blocks.map(b => b[1].trim()), []);
+});
