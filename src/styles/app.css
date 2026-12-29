@@ -1085,7 +1085,9 @@ main[data-mode="shelf"] { grid-template-columns: minmax(0, 1fr); }
 .setbtns .btn { justify-content: center; height: auto; min-height: var(--tap); padding-block: 4px; line-height: 1.25; text-align: center; }   /* with large text a label wraps, not out of the sheet */
 .umpslot, #backupSlot, .brandslot { margin-top: 4px; }
 /* The Brand row: the mode, then the brand it acts on, full width under it (the same in the sheet and the popover) */
-.brandsel { display: block; width: 100%; margin-top: 8px; }
+/* flex, not block: the app's own select (below, §3.5 Select) is a flex row, and `block` here won over it and put the
+   chevron under the brand's name. With a native select, flex takes the full row as block did. */
+.brandsel { display: flex; width: 100%; margin-top: 8px; }
 .brandslot > * { align-self: start; }
 .umplive, .umpslot > .fixsize { align-self: start; }
 .umpnow { display: flex; align-items: center; gap: 8px; }
