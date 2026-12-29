@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { livePalette, roleSlots, shelfEmpty, shelfGrid, matchChip, equivGroup, holdControls, holdNote, potRows, segmented, hero, pickTile, pickRow, pickUseRow, pickGroup, menuTitle, popChips, matchNote, planControls } from '../src/js/ui.js';
 
 const vm = [
@@ -935,4 +936,11 @@ test('the hero has a way to Other brands, named for the paint (F10)', () => {
   // the tag, the paint's line, the way to Other brands and the mark are one unit: a row of its own on a phone
   assert.match(html, /<span class="herorow2">.*herometa.*data-heroequiv.*herobuy.*<\/span>$/s);
   assert.match(hero({ hex: '#711A1A', name: 'Custom #711A1A', custom: true }, false, () => 'none', 'main'), /aria-label="Other brands for this colour"/);
+});
+
+test('the tip link starts hidden and is not in the pages that the iPhone app also shows (CLAUDE_NATIVE §8)', () => {
+  const page = f => readFileSync(new URL(`../src/${f}`, import.meta.url), 'utf8');
+  assert.match(page('index.html'), /<div id="aboutTip" hidden>/);
+  assert.equal(page('index.html').match(/ko-fi\.com/g).length, 1);   // one link, inside #aboutTip; no widget
+  for (const f of ['support.html', 'privacy.html']) assert.doesNotMatch(page(f), /ko-?fi/i);
 });

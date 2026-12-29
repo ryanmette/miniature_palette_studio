@@ -63,6 +63,10 @@ C) or if we ever add a backend (explicit §1 scope change). _Needs scope change 
 A "buy me a coffee" / Ko-fi link in the About panel. Honest, friction-free, won't pay the bills but
 costs nothing and suits a hobby-community tool.
 
+**Built (2026-12-29), on the web only:** About has "Support Palette Studio" with a plain link to
+[ko-fi.com/ryanmette](https://ko-fi.com/ryanmette). The iPhone app hides it (CLAUDE_NATIVE.md §8). Do not give a
+reward for a tip: a reward makes the tip a sale of digital content.
+
 ---
 
 ## 2. Recommendation

@@ -1160,6 +1160,9 @@ item 85, come after the first painters answer.
     (one rule for each kind of file: a backup replaces after the confirm, a list adds). Its hint says so, and a
     file in which no row matches a paint gives a notice that stays (it was the toast "Imported 0 paints").
 
+87. **A Ko-fi link in About** (Ryan; **built 2026-12-29**; `MONETIZATION.md` F). On the web only: the iPhone app
+    hides it, because Apple's guideline 3.1.1 gives in-app purchase as the way to tip the developer.
+
 ### Next (as of 2026-11-24, after v1.21.0)
 
 Ryan's order (2026-11-17: "go with your recommendation"):

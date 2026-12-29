@@ -259,6 +259,11 @@ github-actions-only (CLAUDE.md §4); Capacitor version bumps are deliberate, han
 - **No login, no payments, no IAP in v2.0** (§11). The sanctioned later path is MONETIZATION
   **path C** — the App Store handles payments/accounts, sidestepping the no-backend rule — and
   building it starts by amending §1 here.
+- **No tip link in the app.** The web's About has a Ko-fi link (`#aboutTip`); it is hidden in the HTML and
+  `app.js` shows it only outside Capacitor. Guideline 3.1.1 gives in-app purchase as the way to tip the
+  developer, and the exception for external links (3.1.1(a)) covers the United States storefront only
+  (guidelines read 2026-12-29). `support.html` and `privacy.html` ship inside the app, so they must not
+  carry the link. A tip jar in the app = StoreKit, path C.
 
 ---
 
